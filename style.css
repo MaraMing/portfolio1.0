@@ -1,0 +1,96 @@
+body {
+    padding: 0;
+    background-image: url("https://thumb.ac-illust.com/ce/ce7940dffe880ce2d3da95d71b70a4cc_t.jpeg");
+    margin: 0;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color:salmon;
+    align-items: center;
+}
+nav ul li {
+    float: left
+}
+nav ul li a {
+    display: block;
+    color: #005451;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    background-color: #00A09C;
+}
+header{
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20210823/pngtree-simple-aesthetic-wallpapers-image_768350.jpg");
+    padding: 20px;
+    margin: 0
+    display: flex;
+    text-align: center;
+    color: #005451;
+
+}
+img {
+    border-radius: 50%;
+    justify-content: right;
+}
+.intro{
+    color: #005451;
+    background-color: #FCEFC3;
+    text-align: center;
+    margin: 20px 300px 20px 300px;
+}
+.sec1{
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+h2{
+    color: white;
+    text-align: center;
+}
+#skills{
+    background-color: #00A09C;
+    margin: 20px 300px 20px 300px;
+    padding: 20px;
+    border-radius: 50px;
+    text-align: center;
+}
+#service {
+    background-color: #00A09C;
+    margin: 20px 300px 20px 300px;
+    padding: 20px;
+    border-radius: 50px;
+    text-align: center;
+}
+ul{
+    list-style-type: none;
+    padding: 20px;
+    margin: 0;
+    align-items: center;
+}
+ul li{
+    border: 1px solid darkolivegreen;
+    border-radius: 10px;
+    gap: 100px;
+    background-color: #FCEFC3;
+    margin: 5px;
+    text-align: center;
+    color: #005451;
+}
+.form{ 
+    background-color: salmon;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+}
